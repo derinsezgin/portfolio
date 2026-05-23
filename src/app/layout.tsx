@@ -24,7 +24,7 @@ const jetbrains = JetBrains_Mono({
 })
 
 export const metadata: Metadata = {
-  title: 'Derin Kaçmaz — Business Analyst & Automation Engineer',
+  title: 'Derin Sezgin — Business Analyst & Automation Engineer',
   description: 'Business Analyst + Software Developer. End-to-end solutions spanning process analysis, automated workflows, and SaaS product development.',
   keywords: ['Business Analyst', 'Automation', 'n8n', 'Veeva Vault', 'Flutter', 'SaaS'],
   authors: [{ name: 'Derin Sezgin' }],
