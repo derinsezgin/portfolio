@@ -1,5 +1,6 @@
 import type { Metadata } from 'next'
 import { Syne, DM_Sans, JetBrains_Mono } from 'next/font/google'
+import { SpeedInsights } from '@vercel/speed-insights/next'
 import './globals.css'
 
 const syne = Syne({
@@ -44,6 +45,7 @@ export default function RootLayout({
     <html lang="tr" data-lang="tr" className={`${syne.variable} ${dmSans.variable} ${jetbrains.variable}`}>
       <body className="font-body antialiased">
         {children}
+        <SpeedInsights />
       </body>
     </html>
   )
